@@ -1,7 +1,6 @@
 # 🧠 MNIST Digit Classification (ML Project)
 
 This project applies classic machine learning algorithms to the MNIST dataset of handwritten digits.  
-It was developed as part of a university Machine Learning course project.
 
 ---
 
